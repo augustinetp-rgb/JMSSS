@@ -1,0 +1,10 @@
+*.pyc
+__pycache__/
+my_project/settings.pyc
+db.sqlite3
+.env
+staticfiles/
+venv/
+env/
+.idea/
+.vscode/
