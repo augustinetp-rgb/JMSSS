@@ -27,7 +27,14 @@ SECRET_KEY = 'django-insecure-mx5&mfsmos$p#25wop9jl*r7(dkm1)k+xs%wpa!i&nz%6db24o
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = os.environ.get('DEBUG', 'False') == 'True'
 
-ALLOWED_HOSTS = ['*'] # In production, you would set this to your specific Render URL and GoDaddy domain. For now, '*' allows you to test easily.
+ALLOWED_HOSTS = [
+    'jmss.org.in',
+    'www.jmss.org.in',
+    'jmsss.onrender.com',
+    'localhost',
+    '127.0.0.1',
+    '*' # Kept for safety during transition
+]
 
 # Trust Render's proxy for HTTPS detection
 SECURE_PROXY_SSL_HEADER = ('HTTP_X_FORWARDED_PROTO', 'https')
