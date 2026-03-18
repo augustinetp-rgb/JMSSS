@@ -29,6 +29,11 @@ DEBUG = os.environ.get('DEBUG', 'False') == 'True'
 
 ALLOWED_HOSTS = ['*'] # In production, you would set this to your specific Render URL and GoDaddy domain. For now, '*' allows you to test easily.
 
+# Trust Render's proxy for HTTPS detection
+SECURE_PROXY_SSL_HEADER = ('HTTP_X_FORWARDED_PROTO', 'https')
+# Redirect all HTTP requests to HTTPS (Optional, but recommended)
+# SECURE_SSL_REDIRECT = True 
+
 
 # Application definition
 
